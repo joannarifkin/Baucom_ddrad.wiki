@@ -41,3 +41,6 @@ The pages linked below describe parts of sequence analysis and link to sample sc
 [Quality control](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Quality-control) - assess the quality of your next-generation sequencing reads
 
 [Trimming reads](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Read-trimming) - remove or truncate reads that fail quality cutoffs
+
+[Prepare genome](https://github.com/joannarifkin/Baucom_ddrad/wiki/Genome-resources-for-DNAseq) - retrieve and index a genome for sequence alignment
+
