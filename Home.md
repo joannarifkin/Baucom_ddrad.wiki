@@ -44,3 +44,4 @@ The pages linked below describe parts of sequence analysis and link to sample sc
 
 [Prepare genome](https://github.com/joannarifkin/Baucom_ddrad/wiki/Genome-resources-for-DNAseq) - retrieve and index a genome for sequence alignment
 
+[Align your reads](https://github.com/joannarifkin/Baucom_ddrad/wiki/Align-reads) - align raw sequence data to the indexed genome
