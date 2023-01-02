@@ -7,6 +7,8 @@ You can find resources here to perform genomic sequence analyses in the [Baucom 
 
 You're here because you're working on a DNA sequence analysis project, using either a DNA-based reduced representation approach (RADseq, target capture) or whole-genome sequencing (WGS, poolseq). If you're looking for expression data, go over to the [transcriptome wiki](https://github.com/joannarifkin/Baucom_transcriptome/wiki).  
 
+Note that different library preparations will create different coverage and processing expectations. For example, RADseq libraries include PCR amplification, so variation in coverage is expected. In contrast, WGS should have equal coverage across the entire genome, and regions of high or low coverage may indicate repetitive sequence, misassembly, or hemizygosity. 
+
 First, identify your goals. 
 
 Do you want to ...
