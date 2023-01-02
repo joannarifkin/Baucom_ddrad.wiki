@@ -37,3 +37,5 @@ The pages linked below describe parts of sequence analysis and link to sample sc
 [Downloading and obtaining sequence data](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Downloading-and-obtaining-sequence-data) - a brief guide to retrieving publicly available sequence data from the Sequence Read Archive and Comparative Genomics resources
 
 [Quality control](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Quality-control) - assess the quality of your next-generation sequencing reads
+
+[Trimming reads](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Read-trimming) - remove or truncate reads that fail quality cutoffs
