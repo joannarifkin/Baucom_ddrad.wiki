@@ -24,3 +24,16 @@ Typically, in reference-based bioinformatics pipelines, raw sequence data files 
 The resulting alignment files (.sam, .bam) are then used to identify read counts or variants (.vcf). 
 
 Genome information such as an index (for efficient searching) or an annotation (.gtf, .gff; identifies regions containing genes or TEs) may be included in some of the analysis steps. 
+
+
+## Analysis steps
+
+The pages linked below describe parts of sequence analysis and link to sample scripts and further resources. Several linked the transcriptome resource, which is broadly similar. 
+
+[Getting Started](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Getting-Started) - links to learning to navigate a command line interface and to access computing resources at the University of Michigan
+
+[Using Modules](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Using-modules) - a brief description of the system used on Great Lakes for loading programs and tools
+
+[Downloading and obtaining sequence data](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Downloading-and-obtaining-sequence-data) - a brief guide to retrieving publicly available sequence data from the Sequence Read Archive and Comparative Genomics resources
+
+[Quality control](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Quality-control) - assess the quality of your next-generation sequencing reads
